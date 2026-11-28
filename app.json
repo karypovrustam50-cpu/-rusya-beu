@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "RUSYA BEU",
+    "slug": "rusya-beu",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "rusyabeu",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.rusyabeu"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
